@@ -1,0 +1,4 @@
+AuthType Basic
+AuthName "Acces Restreint - SAE 203 MMI"
+AuthUserFile /TW2-2025/S2/SAE/sae-203-css-non-modif/.htpasswd
+Require valid-user

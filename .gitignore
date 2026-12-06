@@ -1,0 +1,11 @@
+# Identifiants de la base : jamais publiés
+config.php
+.htpasswd
+
+# Ancienne note de rendu (identifiants de test) et documents du cours
+README.txt
+documents/
+
+# Système
+.DS_Store
+Thumbs.db
